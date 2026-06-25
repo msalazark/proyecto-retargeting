@@ -1,0 +1,158 @@
+{
+  "model_name": "retargeting_ctr_lgbm_v3",
+  "version": "v3",
+  "train_date": "2026-06-22",
+  "features": [
+    "hora",
+    "dia_semana",
+    "tiempo_pagina_s",
+    "paginas_sesion",
+    "uso_comparador",
+    "items_carrito",
+    "sesiones_48h",
+    "is_prime_time",
+    "is_weekend",
+    "is_begin_checkout",
+    "is_add_to_cart",
+    "is_mobile",
+    "is_paid",
+    "tiempo_log",
+    "engagement_score",
+    "device",
+    "source_medium",
+    "producto_visto",
+    "cat_producto",
+    "punto_abandono"
+  ],
+  "features_num": [
+    "hora",
+    "dia_semana",
+    "tiempo_pagina_s",
+    "paginas_sesion",
+    "uso_comparador",
+    "items_carrito",
+    "sesiones_48h",
+    "is_prime_time",
+    "is_weekend",
+    "is_begin_checkout",
+    "is_add_to_cart",
+    "is_mobile",
+    "is_paid",
+    "tiempo_log",
+    "engagement_score"
+  ],
+  "features_cat": [
+    "device",
+    "source_medium",
+    "producto_visto",
+    "cat_producto",
+    "punto_abandono"
+  ],
+  "le_dict": {
+    "device": [
+      "desktop",
+      "mobile",
+      "tablet"
+    ],
+    "source_medium": [
+      "directo",
+      "email_claro",
+      "facebook_ads",
+      "google_cpc",
+      "google_organic",
+      "whatsapp_link"
+    ],
+    "producto_visto": [
+      "Claro Tablet",
+      "Motorola Edge 50",
+      "Plan Claro 100GB",
+      "Plan Claro 10GB",
+      "Plan Claro 20GB",
+      "Plan Claro 50GB",
+      "Plan Hogar 200MB",
+      "Samsung Galaxy A55",
+      "Xiaomi 14T",
+      "iPhone 15"
+    ],
+    "cat_producto": [
+      "equipo",
+      "internet_hogar",
+      "plan_movil"
+    ],
+    "punto_abandono": [
+      "add_to_cart",
+      "begin_checkout",
+      "view_item"
+    ]
+  },
+  "score_buckets": {
+    "alta": 0.68,
+    "media": 0.42,
+    "baja": 0.22
+  },
+  "canal_map": {
+    "Alta": "WhatsApp",
+    "Media": "SMS / Push",
+    "Baja": "Email",
+    "Sin contacto": "—"
+  },
+  "metrics": {
+    "auc_roc": 0.7125,
+    "average_prec": 0.7028,
+    "ks_statistic": 0.3342,
+    "precision_top20": 0.7556,
+    "lift_top20": 1.4671
+  },
+  "shap_top10": [
+    {
+      "feature": "engagement_score",
+      "shap_mean": 0.21365948914277644
+    },
+    {
+      "feature": "items_carrito",
+      "shap_mean": 0.1753205084046031
+    },
+    {
+      "feature": "is_mobile",
+      "shap_mean": 0.10676507366994095
+    },
+    {
+      "feature": "is_prime_time",
+      "shap_mean": 0.0903332969819074
+    },
+    {
+      "feature": "hora",
+      "shap_mean": 0.05522167658024373
+    },
+    {
+      "feature": "producto_visto",
+      "shap_mean": 0.04832887615454618
+    },
+    {
+      "feature": "punto_abandono",
+      "shap_mean": 0.04478255964613101
+    },
+    {
+      "feature": "source_medium",
+      "shap_mean": 0.04232590825479675
+    },
+    {
+      "feature": "cat_producto",
+      "shap_mean": 0.03777604518618034
+    },
+    {
+      "feature": "sesiones_48h",
+      "shap_mean": 0.03703279519883271
+    }
+  ],
+  "best_iteration": 27,
+  "arquitectura": "batch_30min · GA4_BQ_export · Vertex_AI_Endpoint · Emblue",
+  "features_eliminados": [
+    "visitas_7d",
+    "visitas_30d",
+    "RFM",
+    "ctr_historico",
+    "antigüedad_meses",
+    "nps_historico"
+  ]
+}
