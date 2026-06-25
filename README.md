@@ -1,4 +1,4 @@
-# P1 · Retargeting CTR — Claro Perú (v3)
+# P1 · Retargeting CTR — Simlulación (v3)
 
 ## Requisitos
 
